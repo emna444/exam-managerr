@@ -1,0 +1,21 @@
+/*@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Nata+Sans:wght@100..900&display=swap');*/
+
+@import "tailwindcss";
+html, body {
+  overflow: auto;
+}
+
+/*@layer base {
+  html {
+    @apply bg-gray-100 text-gray-900 font-sans;
+    font-family: 'Libertinus Sans', 'Nata Sans', sans-serif;
+  }
+}
+body  {
+    background-color: aliceblue;
+    overflow: hidden;
+    
+}
+@layer components {
+ 
+}/*
